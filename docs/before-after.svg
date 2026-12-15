@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect width="900" height="420" rx="14" fill="#0f172a"/>
+  <text x="450" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#f8fafc">Same chat. Different memory.</text>
+  <!-- BEFORE -->
+  <rect x="30" y="64" width="410" height="326" rx="12" fill="#1e293b" stroke="#ef4444" stroke-width="2"/>
+  <text x="50" y="96" font-size="16" font-weight="700" fill="#fca5a5">BEFORE: summary memory</text>
+  <rect x="50" y="112" width="370" height="64" rx="8" fill="#334155"/>
+  <text x="64" y="136" font-size="13" fill="#cbd5e1">You said (3 days ago):</text>
+  <text x="64" y="158" font-size="13" fill="#f8fafc">"Rust 2026 tak seekhna hai, but only</text>
+  <text x="64" y="173" font-size="13" fill="#f8fafc">after finishing my Python project."</text>
+  <text x="235" y="206" text-anchor="middle" font-size="22" fill="#94a3b8">&#8595; AI keeps a short note</text>
+  <rect x="50" y="222" width="370" height="46" rx="8" fill="#7f1d1d"/>
+  <text x="64" y="250" font-size="14" fill="#fecaca">Note: "User likes programming."</text>
+  <text x="50" y="304" font-size="14" fill="#fca5a5">&#10007; Exact words gone</text>
+  <text x="50" y="328" font-size="14" fill="#fca5a5">&#10007; The Rust / Python condition is lost</text>
+  <text x="50" y="352" font-size="14" fill="#fca5a5">&#10007; You must explain everything again</text>
+  <!-- AFTER -->
+  <rect x="460" y="64" width="410" height="326" rx="12" fill="#1e293b" stroke="#22c55e" stroke-width="2"/>
+  <text x="480" y="96" font-size="16" font-weight="700" fill="#86efac">AFTER: KeepSafe-Chat</text>
+  <rect x="480" y="112" width="370" height="64" rx="8" fill="#334155"/>
+  <text x="494" y="136" font-size="13" fill="#cbd5e1">You said (3 days ago):</text>
+  <text x="494" y="158" font-size="13" fill="#f8fafc">"Rust 2026 tak seekhna hai, but only</text>
+  <text x="494" y="173" font-size="13" fill="#f8fafc">after finishing my Python project."</text>
+  <text x="665" y="206" text-anchor="middle" font-size="22" fill="#94a3b8">&#8595; saved word-for-word + searchable</text>
+  <rect x="480" y="222" width="370" height="46" rx="8" fill="#14532d"/>
+  <text x="494" y="250" font-size="14" fill="#bbf7d0">AI gets the exact snippet back</text>
+  <text x="480" y="304" font-size="14" fill="#86efac">&#10003; Exact words, in a readable .md file</text>
+  <text x="480" y="328" font-size="14" fill="#86efac">&#10003; Only relevant snippets (token budget)</text>
+  <text x="480" y="352" font-size="14" fill="#86efac">&#10003; No re-explaining. Stays on your device.</text>
+</svg>

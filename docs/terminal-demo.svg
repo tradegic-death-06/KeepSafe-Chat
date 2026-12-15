@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
+<rect width="860" height="440" rx="12" fill="#0b1020"/>
+<circle cx="24" cy="22" r="6" fill="#ef4444"/><circle cx="44" cy="22" r="6" fill="#f59e0b"/><circle cx="64" cy="22" r="6" fill="#22c55e"/>
+<text x="430" y="26" text-anchor="middle" fill="#64748b" font-size="12">real output from the test run</text>
+<text x="20" y="56" fill="#7dd3fc" xml:space="preserve">$ echo "Mera naam Ravi hai. Mera wifi password: Tiger@2024. Mujhe Python pasand hai, Rust 20</text>
+<text x="20" y="76" fill="#e2e8f0" xml:space="preserve">    26 tak seekhna hai." | keepsafe save "my-learning-plan"</text>
+<text x="20" y="96" fill="#e2e8f0" xml:space="preserve">Saved to chats/my-learning-plan.md  redacted={'PASSWORD': 1}</text>
+<text x="20" y="116" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="20" y="136" fill="#7dd3fc" xml:space="preserve">$ keepsafe search "Rust seekhna"</text>
+<text x="20" y="156" fill="#e2e8f0" xml:space="preserve">--- [my-learning-plan]</text>
+<text x="20" y="176" fill="#e2e8f0" xml:space="preserve">**user:**</text>
+<text x="20" y="196" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="20" y="216" fill="#fbbf24" xml:space="preserve">Mera naam Ravi hai. Mera wifi password: [REDACTED:PASSWORD] Mujhe Python pasand hai, Rust 20</text>
+<text x="20" y="236" fill="#e2e8f0" xml:space="preserve">    26 tak seekhna hai.</text>
+<text x="20" y="256" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="20" y="276" fill="#7dd3fc" xml:space="preserve">$ python3 -c "..."   # AI asks to read a website</text>
+<text x="20" y="296" fill="#e2e8f0" xml:space="preserve">('pending', 'be37f247')</text>
+<text x="20" y="316" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="20" y="336" fill="#7dd3fc" xml:space="preserve">$ keepsafe pending</text>
+<text x="20" y="356" fill="#e2e8f0" xml:space="preserve">be37f247  docs.python.org  reason: need stdlib docs</text>
+<text x="20" y="376" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="20" y="396" fill="#7dd3fc" xml:space="preserve">$ keepsafe approve be37f247</text>
+<text x="20" y="416" fill="#e2e8f0" xml:space="preserve">Approved: docs.python.org</text>
+</svg>

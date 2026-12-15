@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+  <rect width="900" height="360" rx="14" fill="#0f172a"/>
+  <text x="450" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#f8fafc">How KeepSafe-Chat works</text>
+  <!-- memory row -->
+  <rect x="30" y="70" width="120" height="60" rx="10" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="90" y="96" text-anchor="middle" font-size="14" fill="#f8fafc">Your chat</text>
+  <text x="90" y="114" text-anchor="middle" font-size="11" fill="#94a3b8">or ChatGPT/Claude export</text>
+  <rect x="200" y="70" width="120" height="60" rx="10" fill="#1e293b" stroke="#f59e0b"/>
+  <text x="260" y="96" text-anchor="middle" font-size="14" fill="#f8fafc">Auto-redact</text>
+  <text x="260" y="114" text-anchor="middle" font-size="11" fill="#94a3b8">keys, passwords, PII</text>
+  <rect x="370" y="60" width="170" height="80" rx="10" fill="#1e293b" stroke="#22c55e"/>
+  <text x="455" y="88" text-anchor="middle" font-size="14" fill="#f8fafc">Local files</text>
+  <text x="455" y="108" text-anchor="middle" font-size="11" fill="#94a3b8">chat-name.md (verbatim)</text>
+  <text x="455" y="124" text-anchor="middle" font-size="11" fill="#94a3b8">+ SQLite search index</text>
+  <rect x="590" y="70" width="130" height="60" rx="10" fill="#1e293b" stroke="#a78bfa"/>
+  <text x="655" y="96" text-anchor="middle" font-size="14" fill="#f8fafc">Top snippets</text>
+  <text x="655" y="114" text-anchor="middle" font-size="11" fill="#94a3b8">within token budget</text>
+  <rect x="770" y="70" width="100" height="60" rx="10" fill="#1e293b" stroke="#f8fafc"/>
+  <text x="820" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">AI agent</text>
+  <g stroke="#64748b" stroke-width="2" marker-end="url(#a)">
+    <line x1="150" y1="100" x2="198" y2="100"/><line x1="320" y1="100" x2="368" y2="100"/>
+    <line x1="540" y1="100" x2="588" y2="100"/><line x1="720" y1="100" x2="768" y2="100"/>
+  </g>
+  <!-- web gate row -->
+  <text x="30" y="190" font-size="14" font-weight="700" fill="#fbbf24">Web access gate</text>
+  <rect x="30" y="206" width="150" height="70" rx="10" fill="#1e293b" stroke="#f8fafc"/>
+  <text x="105" y="236" text-anchor="middle" font-size="14" fill="#f8fafc">AI agent</text>
+  <text x="105" y="256" text-anchor="middle" font-size="11" fill="#94a3b8">asks to read a site</text>
+  <rect x="240" y="206" width="180" height="70" rx="10" fill="#1e293b" stroke="#f59e0b"/>
+  <text x="330" y="236" text-anchor="middle" font-size="14" fill="#f8fafc">YOU approve</text>
+  <text x="330" y="256" text-anchor="middle" font-size="11" fill="#94a3b8">keepsafe approve &lt;id&gt;</text>
+  <rect x="480" y="206" width="180" height="70" rx="10" fill="#1e293b" stroke="#22c55e"/>
+  <text x="570" y="236" text-anchor="middle" font-size="14" fill="#f8fafc">Fetch (public IPs only)</text>
+  <text x="570" y="256" text-anchor="middle" font-size="11" fill="#94a3b8">honest User-Agent</text>
+  <rect x="720" y="206" width="150" height="70" rx="10" fill="#1e293b" stroke="#ef4444"/>
+  <text x="795" y="236" text-anchor="middle" font-size="14" fill="#f8fafc">Marked UNTRUSTED</text>
+  <text x="795" y="256" text-anchor="middle" font-size="11" fill="#94a3b8">data, not instructions</text>
+  <g stroke="#64748b" stroke-width="2" marker-end="url(#a)">
+    <line x1="180" y1="241" x2="238" y2="241"/><line x1="420" y1="241" x2="478" y2="241"/><line x1="660" y1="241" x2="718" y2="241"/>
+  </g>
+  <text x="450" y="322" text-anchor="middle" font-size="13" fill="#94a3b8">The agent can only ask. It has no approve tool. Only you can say yes.</text>
+</svg>

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keepsafe-chat"
+version = "0.1.0"
+description = "Verbatim, local, private chat memory for AI agents (MCP server + CLI). Your exact words, not lossy summaries."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["mcp>=1.2,<2"]
+keywords = ["mcp", "ai", "memory", "chat", "privacy", "local", "sqlite"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+keepsafe = "keepsafe_chat.cli:main"
+keepsafe-mcp = "keepsafe_chat.server:main"
+
+[tool.setuptools]
+packages = ["keepsafe_chat"]
