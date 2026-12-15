@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Verbatim, local, private chat memory for AI agents (MCP server + CLI). Your exact words, not lossy summaries."
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["mcp>=1.2,<2"]
 keywords = ["mcp", "ai", "memory", "chat", "privacy", "local", "sqlite"]
 

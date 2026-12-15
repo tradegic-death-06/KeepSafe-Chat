@@ -24,7 +24,7 @@ KeepSafe-Chat is a small, free, local memory for AI agents. It saves your chats 
 pip install git+https://github.com/tradegic-death-06/KeepSafe-Chat
 ```
 
-Requires Python 3.9+. Your data lives in `~/.keepsafe-chat` (change with the `KEEPSAFE_HOME` environment variable).
+Requires Python 3.10+. Your data lives in `~/.keepsafe-chat` (change with the `KEEPSAFE_HOME` environment variable).
 
 ## Connect it to your AI (MCP)
 
