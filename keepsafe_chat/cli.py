@@ -2,7 +2,7 @@ import argparse
 import json
 import sys
 
-from . import __version__, approval, hook, importer, store
+from . import __version__, approval, hook, importer, providers, store
 
 
 def main(argv=None):
@@ -60,6 +60,8 @@ def main(argv=None):
     sub.add_parser("hook", help="Claude Code Stop-hook entry point (reads JSON on stdin)")
     sub.add_parser("hook-config", help="print the Claude Code settings snippet for automatic saving")
     sub.add_parser("serve", help="run the MCP server (stdio)")
+    ch = sub.add_parser("chat", help="chat with GPT or Claude using their APIs")
+    ch.add_argument("provider", choices=("gpt", "claude"))
 
     args = p.parse_args(argv)
     hours = lambda: 0 if getattr(args, "forever", False) else getattr(args, "hours", None)  # noqa: E731
@@ -142,7 +144,9 @@ def main(argv=None):
         elif args.cmd == "serve":
             from .server import main as serve
             serve()
-    except (FileNotFoundError, KeyError, FileExistsError, ValueError) as e:
+        elif args.cmd == "chat":
+            providers.run_chat(args.provider)
+    except (FileNotFoundError, KeyError, FileExistsError, RuntimeError, ValueError) as e:
         print(f"Error: {e}", file=sys.stderr)
         sys.exit(1)
 
