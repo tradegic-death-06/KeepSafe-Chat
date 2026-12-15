@@ -1,9 +1,10 @@
 """Import exported chat history (ChatGPT / Claude exports) into verbatim memory."""
+import hashlib
 import json
 import zipfile
 from pathlib import Path
 
-from .store import save_chat
+from . import store
 
 
 def _load(path: Path):
@@ -38,33 +39,48 @@ def _claude_messages(conv):
         role = "user" if m.get("sender") == "human" else "assistant"
         text = (m.get("text") or "").strip()
         if not text:
-            text = "\n".join(
-                c.get("text", "") for c in (m.get("content") or []) if isinstance(c, dict)
-            ).strip()
+            text = "\n".join(c.get("text", "") for c in (m.get("content") or []) if isinstance(c, dict)).strip()
         if text:
             msgs.append({"role": role, "content": text})
     return msgs
 
 
-def import_export(path, home_dir=None):
-    """Detect format and import. Returns dict(chats=N, messages=N, redacted={...})."""
+def import_export(path):
+    """Detect format and import. Safe to run twice (already-imported chats are skipped).
+
+    "Title" and "Title (1)" chats become parts of ONE thread, in the right order.
+    """
     data = _load(Path(path))
     if isinstance(data, dict):
         data = data.get("conversations", [data])
-    chats = msgs_total = 0
-    red = {}
+    items = []
     for i, conv in enumerate(data):
         if "mapping" in conv:
             title, msgs = conv.get("title"), _chatgpt_messages(conv)
+            cid = conv.get("conversation_id") or conv.get("id")
+            when = conv.get("create_time") or 0
         elif "chat_messages" in conv:
             title, msgs = conv.get("name"), _claude_messages(conv)
+            cid = conv.get("uuid")
+            when = conv.get("created_at") or ""
         else:
             continue
         if not msgs:
             continue
-        _, counts = save_chat(title or f"imported-chat-{i + 1}", msgs, home_dir=home_dir)
+        title = title or f"imported-chat-{i + 1}"
+        cid = cid or hashlib.sha1((title + msgs[0]["content"]).encode("utf-8")).hexdigest()[:16]
+        base, n = store.split_continuation(title)
+        items.append(((base.lower(), n or 0, str(when)), title, str(cid), msgs))
+    items.sort(key=lambda x: x[0])
+    chats = skipped = msgs_total = 0
+    red = {}
+    for _key, title, cid, msgs in items:
+        if store.has_chat_id(cid):
+            skipped += 1
+            continue
+        res = store.save_chat(title, msgs, chat_id=cid)
         chats += 1
         msgs_total += len(msgs)
-        for k, v in counts.items():
+        for k, v in res["redacted"].items():
             red[k] = red.get(k, 0) + v
-    return {"chats": chats, "messages": msgs_total, "redacted": red}
+    return {"chats": chats, "messages": msgs_total, "skipped": skipped, "redacted": red}

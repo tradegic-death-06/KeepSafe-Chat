@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "keepsafe-chat"
-version = "0.1.0"
+version = "0.2.0"
 description = "Verbatim, local, private chat memory for AI agents (MCP server + CLI). Your exact words, not lossy summaries."
 readme = "README.md"
 license = { text = "MIT" }

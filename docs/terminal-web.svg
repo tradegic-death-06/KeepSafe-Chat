@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 322" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5">
+<rect width="860" height="322" rx="12" fill="#0b1020"/>
+<circle cx="24" cy="22" r="6" fill="#ef4444"/><circle cx="44" cy="22" r="6" fill="#f59e0b"/><circle cx="64" cy="22" r="6" fill="#22c55e"/>
+<text x="430" y="26" text-anchor="middle" fill="#64748b" font-size="12">real output: web approval gate</text>
+<text x="20" y="54" fill="#94a3b8" xml:space="preserve"># AI asks to read a site; you decide</text>
+<text x="20" y="73" fill="#7dd3fc" xml:space="preserve">$ keepsafe pending</text>
+<text x="20" y="92" fill="#e2e8f0" xml:space="preserve">3b52c030  docs.python.org  reason: need stdlib docs</text>
+<text x="20" y="111" fill="#7dd3fc" xml:space="preserve">$ keepsafe approve 3b52c030 --hours 2</text>
+<text x="20" y="130" fill="#e2e8f0" xml:space="preserve">Approved: docs.python.org</text>
+<text x="20" y="149" fill="#7dd3fc" xml:space="preserve">$ keepsafe allowed</text>
+<text x="20" y="168" fill="#e2e8f0" xml:space="preserve">docs.python.org  (expires 2026-12-15 04:29 UTC)</text>
+<text x="20" y="187" fill="#7dd3fc" xml:space="preserve">$ keepsafe revoke docs.python.org</text>
+<text x="20" y="206" fill="#e2e8f0" xml:space="preserve">Revoked: docs.python.org</text>
+<text x="20" y="225" fill="#7dd3fc" xml:space="preserve">$ keepsafe log</text>
+<text x="20" y="244" fill="#e2e8f0" xml:space="preserve">{"ts": "2026-12-15T02:29:20Z", "event": "request", "domain": "docs.python.org", "reason": "need </text>
+<text x="20" y="263" fill="#e2e8f0" xml:space="preserve">    stdlib docs"}</text>
+<text x="20" y="282" fill="#e2e8f0" xml:space="preserve">{"ts": "2026-12-15T02:29:20Z", "event": "approve", "domain": "docs.python.org", "hours": 2.0}</text>
+<text x="20" y="301" fill="#e2e8f0" xml:space="preserve">{"ts": "2026-12-15T02:29:20Z", "event": "revoke", "domain": "docs.python.org"}</text>
+</svg>

@@ -1,24 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
-<rect width="860" height="440" rx="12" fill="#0b1020"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 455" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5">
+<rect width="860" height="455" rx="12" fill="#0b1020"/>
 <circle cx="24" cy="22" r="6" fill="#ef4444"/><circle cx="44" cy="22" r="6" fill="#f59e0b"/><circle cx="64" cy="22" r="6" fill="#22c55e"/>
-<text x="430" y="26" text-anchor="middle" fill="#64748b" font-size="12">real output from the test run</text>
-<text x="20" y="56" fill="#7dd3fc" xml:space="preserve">$ echo "Mera naam Ravi hai. Mera wifi password: Tiger@2024. Mujhe Python pasand hai, Rust 20</text>
-<text x="20" y="76" fill="#e2e8f0" xml:space="preserve">    26 tak seekhna hai." | keepsafe save "my-learning-plan"</text>
-<text x="20" y="96" fill="#e2e8f0" xml:space="preserve">Saved to chats/my-learning-plan.md  redacted={'PASSWORD': 1}</text>
-<text x="20" y="116" fill="#e2e8f0" xml:space="preserve"></text>
-<text x="20" y="136" fill="#7dd3fc" xml:space="preserve">$ keepsafe search "Rust seekhna"</text>
-<text x="20" y="156" fill="#e2e8f0" xml:space="preserve">--- [my-learning-plan]</text>
-<text x="20" y="176" fill="#e2e8f0" xml:space="preserve">**user:**</text>
-<text x="20" y="196" fill="#e2e8f0" xml:space="preserve"></text>
-<text x="20" y="216" fill="#fbbf24" xml:space="preserve">Mera naam Ravi hai. Mera wifi password: [REDACTED:PASSWORD] Mujhe Python pasand hai, Rust 20</text>
-<text x="20" y="236" fill="#e2e8f0" xml:space="preserve">    26 tak seekhna hai.</text>
-<text x="20" y="256" fill="#e2e8f0" xml:space="preserve"></text>
-<text x="20" y="276" fill="#7dd3fc" xml:space="preserve">$ python3 -c "..."   # AI asks to read a website</text>
-<text x="20" y="296" fill="#e2e8f0" xml:space="preserve">('pending', 'be37f247')</text>
-<text x="20" y="316" fill="#e2e8f0" xml:space="preserve"></text>
-<text x="20" y="336" fill="#7dd3fc" xml:space="preserve">$ keepsafe pending</text>
-<text x="20" y="356" fill="#e2e8f0" xml:space="preserve">be37f247  docs.python.org  reason: need stdlib docs</text>
-<text x="20" y="376" fill="#e2e8f0" xml:space="preserve"></text>
-<text x="20" y="396" fill="#7dd3fc" xml:space="preserve">$ keepsafe approve be37f247</text>
-<text x="20" y="416" fill="#e2e8f0" xml:space="preserve">Approved: docs.python.org</text>
+<text x="430" y="26" text-anchor="middle" fill="#64748b" font-size="12">real output: threads + automatic saving</text>
+<text x="20" y="54" fill="#94a3b8" xml:space="preserve"># 1) Chat hit the limit, new chat "Trip Plan (1)" starts from a summary</text>
+<text x="20" y="73" fill="#7dd3fc" xml:space="preserve">$ echo "Goa jaana hai 12 March ko, budget 20000" | keepsafe save "Trip Plan" --chat-id a</text>
+<text x="20" y="92" fill="#e2e8f0" xml:space="preserve">Saved to thread 'trip-plan' part 1  redacted=nothing</text>
+<text x="20" y="111" fill="#7dd3fc" xml:space="preserve">$ echo "User is planning a Goa trip." | keepsafe save "Trip Plan (1)" --chat-id b --role summary</text>
+<text x="20" y="130" fill="#e2e8f0" xml:space="preserve">Saved to thread 'trip-plan' part 2  redacted=nothing</text>
+<text x="20" y="149" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="20" y="168" fill="#7dd3fc" xml:space="preserve">$ keepsafe list</text>
+<text x="20" y="187" fill="#e2e8f0" xml:space="preserve">trip-plan  parts=2  0.3 KB</text>
+<text x="20" y="206" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="20" y="225" fill="#7dd3fc" xml:space="preserve">$ keepsafe search "Goa budget"</text>
+<text x="20" y="244" fill="#e2e8f0" xml:space="preserve">--- [trip-plan / part 1]</text>
+<text x="20" y="263" fill="#e2e8f0" xml:space="preserve">**user:** Goa jaana hai 12 March ko, budget 20000</text>
+<text x="20" y="282" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="20" y="301" fill="#fbbf24" xml:space="preserve">--- [trip-plan / part 2 (summary)]</text>
+<text x="20" y="320" fill="#fbbf24" xml:space="preserve">**summary:** User is planning a Goa trip.</text>
+<text x="20" y="339" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="20" y="358" fill="#94a3b8" xml:space="preserve"># 2) Automatic saving (Claude Code Stop hook)</text>
+<text x="20" y="377" fill="#7dd3fc" xml:space="preserve">$ echo {"session_id":"s1","transcript_path":"t.jsonl"} | keepsafe hook</text>
+<text x="20" y="396" fill="#7dd3fc" xml:space="preserve">$ keepsafe list</text>
+<text x="20" y="415" fill="#e2e8f0" xml:space="preserve">mera-api-key-redacted-api_key-hai-login-page-banana  parts=1  0.3 KB  project=myapp</text>
+<text x="20" y="434" fill="#e2e8f0" xml:space="preserve">trip-plan  parts=2  0.3 KB</text>
 </svg>

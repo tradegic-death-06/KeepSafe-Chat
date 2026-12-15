@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+  <rect width="900" height="400" rx="14" fill="#0f172a"/>
+  <text x="450" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#f8fafc">Limit reached? The conversation stays whole.</text>
+  <rect x="30" y="64" width="250" height="120" rx="10" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="46" y="90" font-size="14" font-weight="700" fill="#f8fafc">Chat window 1: "Trip Plan"</text>
+  <text x="46" y="114" font-size="12" fill="#cbd5e1">"Goa jaana hai 12 March ko,</text>
+  <text x="46" y="132" font-size="12" fill="#cbd5e1"> budget 20000"  (exact words)</text>
+  <text x="46" y="162" font-size="12" fill="#94a3b8">limit hit</text>
+  <rect x="30" y="214" width="250" height="120" rx="10" fill="#1e293b" stroke="#f59e0b"/>
+  <text x="46" y="240" font-size="14" font-weight="700" fill="#f8fafc">Chat window 2: "Trip Plan (1)"</text>
+  <text x="46" y="264" font-size="12" fill="#fcd34d">AI summary only:</text>
+  <text x="46" y="282" font-size="12" fill="#cbd5e1">"User plans a Goa trip."</text>
+  <text x="46" y="312" font-size="12" fill="#94a3b8">+ new messages continue here</text>
+  <line x1="280" y1="124" x2="338" y2="190" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="280" y1="274" x2="338" y2="214" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="340" y="150" width="260" height="100" rx="10" fill="#1e293b" stroke="#22c55e" stroke-width="2"/>
+  <text x="356" y="178" font-size="14" font-weight="700" fill="#86efac">ONE thread: trip-plan.md</text>
+  <text x="356" y="200" font-size="12" fill="#cbd5e1">Part 1: exact words (kept)</text>
+  <text x="356" y="218" font-size="12" fill="#cbd5e1">Part 2: summary + new words</text>
+  <text x="356" y="238" font-size="11" fill="#94a3b8">"Name (1)" joins "Name" automatically</text>
+  <line x1="600" y1="200" x2="658" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="660" y="120" width="210" height="160" rx="10" fill="#1e293b" stroke="#a78bfa"/>
+  <text x="676" y="148" font-size="14" font-weight="700" fill="#f8fafc">AI calls resume_thread</text>
+  <text x="676" y="174" font-size="12" fill="#cbd5e1">Gets back, in order:</text>
+  <text x="676" y="196" font-size="12" fill="#86efac">&#10003; "Goa jaana hai 12 March</text>
+  <text x="676" y="212" font-size="12" fill="#86efac">   ko, budget 20000"</text>
+  <text x="676" y="234" font-size="12" fill="#86efac">&#10003; your newest messages</text>
+  <text x="676" y="258" font-size="11" fill="#94a3b8">summary ranks below real words</text>
+  <text x="450" y="372" text-anchor="middle" font-size="13" fill="#94a3b8">No re-explaining. The summary is kept, but your exact words win.</text>
+</svg>
