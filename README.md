@@ -88,6 +88,28 @@ keepsafe reindex                                       # rebuild search from the
 
 Search ranks by relevance with a small boost for recent threads. Set `KEEPSAFE_MAX_MB` to get a warning when your memory grows past a size.
 
+### Chat with GPT or Claude
+
+KeepSafe-Chat can also send prompts to the OpenAI and Anthropic APIs. Set the
+API key for the provider you want, then start a chat:
+
+```bash
+export OPENAI_API_KEY="your-openai-api-key"
+keepsafe chat gpt
+
+export ANTHROPIC_API_KEY="your-anthropic-api-key"
+keepsafe chat claude
+```
+
+Type `/exit` to end the chat. The conversation stays in process memory and is
+not written to KeepSafe-Chat's local memory. GPT requests set `store: false`;
+OpenAI API data and Anthropic API data are not used to train models by default
+under their API data policies. Prompts are still sent to the chosen provider
+for inference and may be retained under that provider's abuse-monitoring
+policies; this is not a zero-retention or offline mode. Set
+`KEEPSAFE_OPENAI_MODEL` or `KEEPSAFE_ANTHROPIC_MODEL` to override the default
+models.
+
 ### Bring your old chats
 
 Export your data from ChatGPT or Claude, then:
